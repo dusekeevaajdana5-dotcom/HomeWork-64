@@ -1,8 +1,14 @@
+import {Grid} from "@mui/material";
+
+
 const Home = () => {
+
+
+
     return (
-        <div>
-           Here will be HOOOMe
-        </div>
+        <Grid container spacing={3}>
+
+        </Grid>
     );
 };
 
