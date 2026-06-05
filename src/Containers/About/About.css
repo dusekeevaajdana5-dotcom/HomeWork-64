@@ -6,6 +6,7 @@
     margin-bottom: 96px;
     margin-right: auto;
     margin-left: auto;
+    border-radius: 150px;
 }
 
 .quotes {
@@ -20,7 +21,7 @@
     font-weight: 500;
     font-size: 24px;
     line-height: 140%;
-    color: #283c54;
+    color: #b51343;
     margin-left: 130px;
     margin-top: 130px;
     padding-top: 50px;

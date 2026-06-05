@@ -5,9 +5,9 @@ const Contacts = () => {
         <div className="block-2 column-gap-4">
             <div className="info">
                 <div className="inner-info">Контакты</div>
-                <div>Адрес:г. Сочи, ул. Бзугу, 9</div>
-                <Link className="phone" to="/">Телефон: 8 (622) 62-05-63</Link>
-                <div>E-mail: yachtclub-sochi@mail.ru</div>
+                <div>Адрес:г. Бишкек, Токтоналиева 8/2</div>
+                <Link className="phone" to="/">Телефон: +996 (555) 86 77 66</Link>
+                <div>hello@attractor-school.com</div>
             </div>
         </div>
     );
