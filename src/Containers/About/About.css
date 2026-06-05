@@ -1,0 +1,41 @@
+.advice {
+    max-width: 1028px;
+    min-height: 264px;
+    background-color: #ededf3;
+    margin-top: 75px;
+    margin-bottom: 96px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.quotes {
+    margin-top: 40px;
+    margin-left: -30px;
+}
+
+.advice-text {
+    max-width: 770px;
+    margin-top: -40px;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 140%;
+    color: #283c54;
+    margin-left: 130px;
+    margin-top: 130px;
+    padding-top: 50px;
+}
+
+.inner-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    color: #283c54;
+    margin-left: 130px;
+}
+
+.advice-link {
+    font-weight: 600;
+    color: #009a93;
+    text-decoration: none;
+}
